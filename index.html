@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteGent | Men's Clothing Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Elite<span>Gent</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1>Elevate Your Style</h1>
+            <p>Discover the latest trends in men's fashion with our premium collection of clothing and accessories.</p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </section>
+    <section class="container">
+        <h2 class="section-title">Our Collection</h2>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="shirts">Shirts</button>
+            <button class="filter-btn" data-filter="pants">Pants</button>
+            <button class="filter-btn" data-filter="shoes">Shoes</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+        
+        <div class="products">
+            <div class="product" data-category="shirts">
+                <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Classic White Shirt" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Classic White Shirt</h3>
+                    <p class="product-price">$49.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product" data-category="pants">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Slim Fit Chinos" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Slim Fit Chinos</h3>
+                    <p class="product-price">$59.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+     </div>
+            <div class="product" data-category="shoes">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leather Sneakers" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Leather Sneakers</h3>
+                    <p class="product-price">$89.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="https://lh3.googleusercontent.com/fZHuf_XjqkbDYPnRmYUDLhu22FdcHv_u5ybNHt-A6N2DMF9mOYgapwjNMUcIf7a6-QLk21z-IJ6GxNpeehttCeLPZDR3T8unsn6I3jEUxBnwkJk3TSv0mMlhVoWdVPv3HihyFncF" alt="Premium Leather Belt" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Premium Leather Belt</h3>
+                    <p class="product-price">$39.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product" data-category="shirts">
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Denim Shirt" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Denim Shirt</h3>
+      <p class="product-price">$54.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product" data-category="pants">
+                <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Classic Jeans" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Classic Jeans</h3>
+                    <p class="product-price">$64.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product" data-category="shoes">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Formal Shoes" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Formal Shoes</h3>
+                    <p class="product-price">$99.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sunglasses" class="product-img">
+                <div class="product-content">
+                    <h3 class="product-title">Designer Sunglasses</h3>
+                    <p class="product-price">$79.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>EliteGent</h3>
+                    <p>Premium men's clothing store offering the latest fashion trends with quality and style.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="#">Home</a>
+                    <a href="#">Shop</a>
+                    <a href="#">Collections</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact</a>
+      </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, City</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 8900</p>
+                    <p><i class="fas fa-envelope"></i> info@elitegent.com</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    <p>Subscribe to our newsletter for updates</p>
+                </div>
+            </div>
+            
+        </div>
+    </footer>
